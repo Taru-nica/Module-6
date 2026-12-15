@@ -65,10 +65,7 @@ print("Area of a circle:", circle.calculate_area())
 ```
 
 ## Output
-```
-<img width="621" height="164" alt="image" src="https://github.com/user-attachments/assets/96a259c0-7a04-44d3-bd7b-7c7a8408b255" />
-
-```
+<img width="621" height="164" alt="image" src="https://github.com/user-attachments/assets/fa82637d-b468-4034-90fd-480c459927a3" />
 
 ## Result
 The program using abstract class is executed successfully.
